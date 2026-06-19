@@ -1,0 +1,345 @@
+/* ================= GENERAL ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ================= BODY ================= */
+
+body{
+    font-family:Poppins,sans-serif;
+
+    background:#1f1720;
+
+    color:#f3edf7;
+
+    height:100vh;
+
+    display:flex;
+
+    flex-direction:column;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    height:75px;
+
+    background:#2a1f2d;
+
+    border-bottom:1px solid #5a465c;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 30px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* LOGO */
+
+.header-logo h1{
+    font-size:24px;
+
+    color:#f8eef5;
+}
+
+.header-logo p{
+    font-size:13px;
+
+    color:#cdbbcf;
+
+    margin-top:3px;
+}
+
+/* ADMIN */
+
+.header-admin{
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+}
+
+.admin-item{
+    background:#3b2b3e;
+
+    padding:10px 14px;
+
+    border-radius:10px;
+
+    font-size:14px;
+
+    color:#eaddea;
+}
+
+.estado{
+    color:#8ef0b0;
+}
+
+/* ================= CONTENEDOR PRINCIPAL ================= */
+
+.contenedor-principal{
+    flex:1;
+
+    display:flex;
+
+    overflow:hidden;
+}
+
+/* ================= PANEL IZQUIERDO ================= */
+
+.panel-control{
+    width:260px;
+
+    background:#2b1f30;
+
+    border-right:1px solid #5a465c;
+
+    padding:20px;
+
+    overflow-y:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* TITULOS */
+
+.panel-control h2{
+    font-size:18px;
+
+    margin-bottom:15px;
+
+    color:#f7eaf3;
+}
+
+/* SECCIONES */
+
+.panel-control section{
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+}
+
+/* BOTONES */
+
+.panel-control button{
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#3b2b3e;
+
+    color:#f3edf7;
+
+    text-align:left;
+
+    cursor:pointer;
+
+    transition:0.2s;
+
+    font-size:14px;
+}
+
+.panel-control button:hover{
+    background:#7c4d6d;
+}
+
+/* LINEAS */
+
+hr{
+    border:none;
+
+    border-top:1px solid #5a465c;
+}
+
+/* ================= PANEL CENTRAL ================= */
+
+.panel-grafo{
+    flex:1;
+
+    background:#19131b;
+
+    padding:20px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* SUPERIOR */
+
+.top-panel{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.top-panel h2{
+    font-size:24px;
+
+    color:#f8eef5;
+}
+
+.top-panel p{
+    color:#cdbbcf;
+
+    margin-top:5px;
+}
+
+/* BOTON PRINCIPAL */
+
+.btn-principal{
+    padding:12px 18px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#7c4d6d;
+
+    color:white;
+
+    cursor:pointer;
+
+    transition:0.2s;
+}
+
+.btn-principal:hover{
+    background:#9a6488;
+}
+
+/* ================= GRAFO ================= */
+
+#grafo{
+    flex:1;
+
+    background:#140f16;
+
+    border:1px solid #5a465c;
+
+    border-radius:15px;
+
+    position:relative;
+
+    overflow:hidden;
+}
+
+/* ================= PANEL DERECHO ================= */
+
+.panel-derecho{
+    width:300px;
+
+    background:#241b27;
+
+    border-left:1px solid #5a465c;
+
+    padding:20px;
+
+    overflow-y:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+}
+
+/* TITULOS */
+
+.panel-derecho h2{
+    font-size:18px;
+
+    margin-bottom:15px;
+
+    color:#f7eaf3;
+}
+
+/* CARDS */
+
+.pedido-card{
+    background:#312335;
+
+    border:1px solid #5a465c;
+
+    border-radius:12px;
+
+    padding:15px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:8px;
+}
+
+.pedido-card h3{
+    color:#f8eef5;
+}
+
+.pedido-card p{
+    color:#d8c7d8;
+
+    font-size:14px;
+}
+
+/* ================= PANEL RESULTADOS ================= */
+
+.panel-resultados{
+    height:150px;
+
+    background:#241b27;
+
+    border-top:1px solid #5a465c;
+
+    padding:20px;
+
+    overflow:auto;
+}
+
+/* TITULO */
+
+.panel-resultados h2{
+    margin-bottom:15px;
+
+    color:#f7edf5;
+}
+
+/* RESULTADO */
+
+#resultado{
+    color:#eaddea;
+
+    line-height:1.6;
+}
+
+/* ================= SCROLL ================= */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{s
+    background:#6a526d;
+
+    border-radius:10px;
+}

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>
+        Delivery Simulator
+    </title>
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="header-logo">
+            <h1>
+                Delivery Simulator
+            </h1>
+            <p>
+                Sistema Administrativo de Delivery
+            </p>
+        </div>
+
+        <div class="header-admin">
+
+            <div class="admin-item">
+
+                Administradores:
+                Erika Graciela  • Marilyn Esther
+
+            </div>
+
+            <div class="admin-item estado">
+                ● Sistema Activo
+            </div>
+
+        </div>
+
+    </header>
+    <main class="contenedor-principal">
+        <aside class="panel-control">
+            <section>
+                <h2>
+                    Dashboard
+                </h2>
+
+                <button>
+                    Inicio
+                </button>
+
+                <button>
+                    Resumen General
+                </button>
+
+            </section>
+
+            <hr>
+            <section>
+
+                <h2>
+                    Gestión
+                </h2>
+
+                <button>
+                    Clientes
+                </button>
+
+                <button>
+                    Restaurantes
+                </button>
+
+                <button>
+                    Zonas
+                </button>
+
+            </section>
+
+            <hr>
+            <section>
+
+                <h2>
+                    Logística
+                </h2>
+
+                <button>
+                    Rutas
+                </button>
+
+                <button>
+                    Pedidos
+                </button>
+
+                <button>
+                    Entregas
+                </button>
+            </section>
+
+            <hr>
+            <section>
+
+                <h2>
+                    Recorridos
+                </h2>
+
+                <button>
+                    BFS
+                </button>
+
+                <button>
+                    DFS
+                </button>
+
+            </section>
+
+            <hr>
+            <section>
+
+                <h2>
+                    Estadísticas
+                </h2>
+
+                <button>
+                    Reportes
+                </button>
+
+                <button>
+                    Historial
+                </button>
+
+            </section>
+
+        </aside>
+
+        <section class="panel-grafo"> <!--panel central-->
+            <div class="top-panel">
+
+                <div>
+                    <h2>
+                        Mapa de Delivery
+                    </h2>
+                    <p>
+                        Visualización de rutas y conexiones
+                    </p>
+                </div>
+
+                <button class="btn-principal">
+
+                    Calcular Ruta
+
+                </button>
+
+            </div>
+            <div id="grafo">
+            </div>
+
+        </section>
+        <aside class="panel-derecho">
+            <section> <!--pedidos -->
+
+                <h2>
+                    Pedidos en Curso
+                </h2>
+
+                <div class="pedido-card">
+
+                    <h3>
+                        Sin pedidos
+                    </h3>
+
+                    <p>
+                        Esperando operacones...
+                    </p>
+                </div>
+            </section>
+
+            <hr>
+            <section>
+
+                <h2>
+                    Estado del Sistema
+                </h2>
+
+                <div class="pedido-card">
+                    <p>
+                        Grafo inicializado
+                    </p>
+                    <p>
+                        Sin rutas calculadas
+                    </p>
+                </div>
+            </section>
+        </aside>
+    </main>
+    <footer class="panel-resultados">
+        <h2>
+            Resultados
+        </h2>
+        <div id="resultado">
+
+            Sistema iniciado correctamente...
+
+        </div>
+    </footer>
+<!--conecciones-->
+    <script type="module"
+            src="js/app.js">
+    </script>
+
+</body>
+
+</html>
